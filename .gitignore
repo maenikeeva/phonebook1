@@ -1,0 +1,6 @@
+KURSACH/
+Debug/
+*.exe
+*.o
+*.obj
+build/
